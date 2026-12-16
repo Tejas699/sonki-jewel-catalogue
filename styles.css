@@ -21,3 +21,27 @@ footer{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap
 @media(max-width:420px){.toolbar{flex-direction:column}.select{width:100%;min-height:43px}.search{min-height:43px}.grid{gap:9px}.name{font-size:18px}.price{font-size:15px}.lightbox{padding:20px 48px}.arrow{width:34px;height:48px}}
 
 .whatsapp-link{display:inline-block;margin-top:11px;padding:10px 16px;border-radius:4px;background:#218b55;color:white;text-decoration:none;font-size:12px;font-weight:700}
+
+/* Sonki Jewel pagination */
+.pagination{display:flex;align-items:center;justify-content:center;gap:7px;margin:30px auto 8px;flex-wrap:nowrap}
+.pagination[hidden]{display:none}
+.page-number,.page-arrow{min-width:40px;height:40px;padding:0 10px;border:1px solid #dfcda7;border-radius:5px;background:#fffdf8;color:#79520c;font:600 13px 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.page-number:hover,.page-arrow:hover:not(:disabled){background:#f1e5c9;border-color:#b58a35}
+.page-number.active{background:linear-gradient(135deg,#a87919,#76500d);border-color:#8e6415;color:#fffaf0;box-shadow:0 3px 9px #76500d30}
+.page-arrow{font-size:23px;line-height:1}
+.page-arrow:disabled{opacity:.35;cursor:not-allowed}
+.page-ellipsis{min-width:18px;text-align:center;color:#9a7b43;font-size:17px}
+.empty{padding:44px 18px 52px;border:1px dashed #dfcda7;border-radius:9px;background:linear-gradient(145deg,#fffdf8,#f7efdf)}
+.empty-art{display:block;width:150px;height:110px;margin:0 auto 12px;filter:drop-shadow(0 5px 5px #8b68151a)}
+.empty h3{margin:0 0 8px;font:600 27px 'Cormorant Garamond',Georgia,serif;color:#79520c}
+.empty p{margin:0;color:#81745f;font-size:13px;line-height:1.6}
+.skeleton-card{pointer-events:none}
+.skeleton-photo,.skeleton-info i,.skeleton-info b,.skeleton-info div{display:block;background:linear-gradient(90deg,#eee5d4 25%,#f8f2e7 50%,#eee5d4 75%);background-size:200% 100%;animation:sonki-shimmer 1.35s ease-in-out infinite}
+.skeleton-photo{aspect-ratio:1}
+.skeleton-info{padding:15px 16px 17px}
+.skeleton-info i{width:34%;height:8px;margin-bottom:11px;border-radius:5px}
+.skeleton-info b{width:78%;height:17px;margin-bottom:13px;border-radius:5px}
+.skeleton-info div{width:100%;height:32px;border-radius:4px}
+@keyframes sonki-shimmer{to{background-position:-200% 0}}
+@media(max-width:760px){.pagination{gap:5px;margin-top:24px}.page-number,.page-arrow{min-width:36px;height:38px;padding:0 8px;font-size:12px}.page-arrow{font-size:21px}.empty{padding:34px 14px}}
+@media(prefers-reduced-motion:reduce){.skeleton-photo,.skeleton-info i,.skeleton-info b,.skeleton-info div{animation:none}}
